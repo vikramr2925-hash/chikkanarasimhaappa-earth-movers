@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: chikkanarasimhaappa-earth-movers
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
